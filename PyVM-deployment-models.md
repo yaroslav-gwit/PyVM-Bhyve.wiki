@@ -1,2 +1,2 @@
-# Single host deployment
-# Multihost deployment
+# Single host deployments
+# Multihost deployments
