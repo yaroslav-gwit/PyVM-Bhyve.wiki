@@ -2,4 +2,6 @@ Welcome to the PyVM-Bhyve wiki!
 
 This project was born out of necessity for fast VM deployments on a "not so modern" hardware, be it an old Dell Optiplex PC or a used Lenovo Thinkpad -- you don't always have the means to buy all new and powerful. With help of FreeBSD, ZFS, Bhyve and a small bit of Python code I was able to achieve that: VM is deployed from start to end (including SSH keys, IP address, hostname, and any custom deployment scripts) within 10 seconds or less depending on the hardware.
 
-Today project is in use by many, for it's portability, reliability and speed (it's a FreeBSD system after all :rocket: )
+Today project is in use by many for it's portability, reliability and speed (it's a FreeBSD system after all :rocket:)
+
+NOTE! ISO installations are not supported at the moment, but I can implement it if there is a need for it. PyVM supports and number of Linux distros, FreeBSD, OpenBSD, and (even) Windows (with limited deployment options).
