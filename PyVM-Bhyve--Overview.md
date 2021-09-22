@@ -4,7 +4,8 @@ This project was born out of necessity for fast VM deployments on a "not so mode
 
 Today project is in use by many for it's portability, reliability and speed (it's a FreeBSD system after all :rocket:)
 
-### PyVM supports and number of Linux distros, FreeBSD, OpenBSD, and (even) Windows (with limited deployment options). Supported OS list:
+### Supported OSes
+PyVM supports and number of Linux distros, FreeBSD, OpenBSD, and (even) Windows (with limited deployment options). Supported OS list:
 * AlmaLinux 8
 * RockyLinux 8
 * Fedora 34
