@@ -15,4 +15,4 @@ PyVM supports and number of Linux distros, FreeBSD, OpenBSD, and (even) Windows 
 * FreeBSD 13
 * OpenBSD 6
 * Windows 10
-> NOTE! ISO installations are not supported at the moment, but I can implement it if there is a need for it.
+> NOTE! ISO installations are not supported at the moment, but I can implement this feature if there is a need for it.
