@@ -1,5 +1,5 @@
 # PyVM Bhyve Overview
-Would like to discover what our product can do? Then the ideal place for you to start would be here: [Project Overview](https://github.com/yaroslav-gwit/PyVM-Bhyve/wiki/1.-PyVM-Bhyve--Overview)
+Would like to discover what this product can do? Then the ideal place for you to start would be here: [Project Overview](https://github.com/yaroslav-gwit/PyVM-Bhyve/wiki/1.-PyVM-Bhyve--Overview)
 
 # VM deployment
 Ready to deploy your first VM? Here are some docs for that: [VM Deployment](https://github.com/yaroslav-gwit/PyVM-Bhyve/wiki/3.-VM-deployment)
